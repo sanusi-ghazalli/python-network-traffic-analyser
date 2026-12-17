@@ -1,20 +1,21 @@
-
 # Python Network Traffic Analyser
 
-A beginner-friendly Python cybersecurity project that analyses network traffic records, counts connection activity and identifies potentially suspicious source IP addresses.
+This is my second Python cybersecurity portfolio project. I built it to practise Python programming and learn how to analyse network traffic using sample data.
+
+The project focuses on counting network connections, checking denied connection attempts and identifying IP addresses that may need further investigation.
 
 ## Project Objectives
 
-The goal of this project is to practise Python programming and basic cybersecurity analysis using sample network traffic data.
+I wanted to use Python to understand basic network traffic analysis and how simple detection rules can help identify unusual connection activity.
 
 ## Features
 
 - Reads network traffic records from a CSV file.
 - Counts allowed and denied connections.
-- Tracks connections by source IP address.
-- Counts denied connections by source IP.
-- Identifies potentially suspicious IP addresses using a configurable detection threshold.
-- Generates and saves a security analysis report.
+- Tracks how many connections come from each source IP address.
+- Counts denied connections for each source IP.
+- Flags IP addresses that reach a configurable detection threshold.
+- Generates and saves a network traffic analysis report.
 
 ## Technologies Used
 
@@ -38,6 +39,8 @@ python-network-traffic-analyser/
 
 ## How to Run
 
+To run this project:
+
 1. Make sure Python 3 is installed.
 2. Download or clone this repository.
 3. Open a terminal in the project folder.
@@ -47,30 +50,35 @@ python-network-traffic-analyser/
 python analyser.py
 ```
 
-The programme reads `logs/sample_traffic.csv`, displays the analysis results and generates `report.txt`.
+The programme will read `logs/sample_traffic.csv`, analyse the network connection records, display the results and save a report as `report.txt`.
 
 ## Detection Logic
 
-The analyser uses a configurable threshold to identify source IP addresses with repeated denied connections.
+I used a configurable threshold to identify IP addresses with repeated denied connections.
 
-For example, with a threshold of 3, an IP address with 3 or more denied connections is flagged as potentially suspicious.
+For example, when the threshold is set to 3, an IP address with 3 or more denied connections will be flagged as potentially suspicious.
 
-Being flagged does not confirm malicious activity. Further investigation is required.
+This does not mean the IP address is confirmed to be malicious. It only means that the activity meets the detection rule and may need further investigation.
 
 ## Project Scope and Limitations
 
-- Uses fictional sample network traffic records.
-- Analyses CSV data rather than capturing live network traffic.
-- Uses denied connection counts as a basic detection indicator.
-- Does not confirm whether an IP address is malicious.
-- Does not perform automatic IP blocking or intrusion prevention.
+There are a few limitations to this project:
 
-## Learning Outcomes
+- The project uses sample network traffic records rather than live network traffic.
+- The analysis is based on CSV data.
+- Denied connection counts are used as a basic indicator of potentially suspicious activity.
+- The programme does not confirm whether an IP address is malicious.
+- It does not perform automatic IP blocking or intrusion prevention.
 
-Through this project, I practised:
+## What I Learned
+
+While working on this project, I practised:
 
 - Reading and processing CSV files using Python.
-- Working with dictionaries and loops.
-- Counting network connections and analysing source IP addresses.
-- Applying conditional logic and configurable detection thresholds.
-- Generating a security analysis report.
+- Using dictionaries to store and count information.
+- Working with loops and conditional statements.
+- Counting network connections by source IP address.
+- Using a configurable threshold for basic suspicious activity detection.
+- Generating and saving a security analysis report.
+
+This project helped me understand how Python can be used for basic cybersecurity analysis, and I hope to build on these skills in my next projects.
