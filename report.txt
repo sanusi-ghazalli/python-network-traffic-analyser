@@ -1,9 +1,10 @@
+/content
 NETWORK TRAFFIC ANALYSIS REPORT
 ===============================
 Detection threshold: 3
-Total CSV records: 14
+Total CSV records: 11
 Valid records: 11
-Invalid records: 3
+Invalid records: 0
 Analysed connections: 11
 Allowed connections: 7
 Denied connections: 4
@@ -24,3 +25,5 @@ SUSPICIOUS ACTIVITY DETECTION
 Status: POTENTIALLY SUSPICIOUS
 
 Total suspicious IP addresses: 1
+
+Report saved successfully!
