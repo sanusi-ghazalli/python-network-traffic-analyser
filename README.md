@@ -10,8 +10,6 @@ I wanted to use Python to understand basic network traffic analysis and how simp
 
 ## Features
 
-# Features
-
 - Reads network traffic records from a CSV file.
 - Validates required source IP and connection status fields.
 - Identifies and counts invalid records.
