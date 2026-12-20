@@ -10,6 +10,7 @@ I wanted to use Python to understand basic network traffic analysis and how simp
 
 ## Features
 
+- Validates IP address formats using Python's built-in `ipaddress` module.
 - Reads network traffic records from a CSV file.
 - Validates required source IP and connection status fields.
 - Identifies and counts invalid records.
@@ -26,6 +27,7 @@ I wanted to use Python to understand basic network traffic analysis and how simp
 - CSV file handling
 - Python dictionaries and loops
 - Conditional statements
+- Python ipaddress module
 - Google Colab
 
 ## Project Structure
