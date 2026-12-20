@@ -10,11 +10,16 @@ I wanted to use Python to understand basic network traffic analysis and how simp
 
 ## Features
 
+# Features
+
 - Reads network traffic records from a CSV file.
+- Validates required source IP and connection status fields.
+- Identifies and counts invalid records.
+- Tracks valid and invalid records separately.
 - Counts allowed and denied connections.
-- Tracks how many connections come from each source IP address.
+- Tracks connection activity by source IP address.
 - Counts denied connections for each source IP.
-- Flags IP addresses that reach a configurable detection threshold.
+- Flags potentially suspicious IP addresses using a configurable detection threshold.
 - Generates and saves a network traffic analysis report.
 
 ## Technologies Used
