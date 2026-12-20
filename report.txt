@@ -1,7 +1,10 @@
 NETWORK TRAFFIC ANALYSIS REPORT
 ===============================
 Detection threshold: 3
-Total connections: 11
+Total CSV records: 14
+Valid records: 11
+Invalid records: 3
+Analysed connections: 11
 Allowed connections: 7
 Denied connections: 4
 
