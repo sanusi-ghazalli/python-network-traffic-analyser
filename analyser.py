@@ -1,6 +1,7 @@
 # PROJECT 002: PYTHON NETWORK TRAFFIC ANALYSER
 
 import csv
+import ipaddress
 
 # Detection setting
 threshold = 3
